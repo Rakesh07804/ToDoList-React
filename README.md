@@ -30,20 +30,6 @@ This app allows users to add tasks with dates, schedule future tasks, get due-to
 
 ---
 
-## 📂 Project Structure
-
-src/
-├─ components/
-│ ├─ Header.jsx
-│ ├─ header.module.css
-│ ├─ Todo.jsx
-│ ├─ todo.module.css
-│ ├─ TodoItem.jsx
-│ └─ todoItem.module.css
-├─ App.jsx
-├─ App.css
-└─ main.jsx
-
 
 
 ---
