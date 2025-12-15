@@ -1,0 +1,85 @@
+.todoItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+    border-radius: 12px;
+    background: #f9f9f9;
+    transition: all 0.3s;
+}
+
+.todoItem h4 {
+    margin: 0;
+}
+
+.todoItem small {
+    color: #666;
+}
+
+/* Right section */
+.right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Cancel button */
+.todoItem button {
+    background: #ff5252;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.todoItem button:hover {
+    background: #d32f2f;
+}
+
+/* Completed */
+.completed {
+    background: #eeeeee;
+    opacity: 0.7;
+}
+
+.completed h4 {
+    text-decoration: line-through;
+    color: #777;
+}
+
+/* Due Today */
+.dueToday {
+    border-left: 6px solid #ff9800;
+    background: #fff8e1;
+}
+
+/* Scheduled */
+.scheduled {
+    border-left: 6px solid #2196f3;
+}
+
+/* Badges */
+.badge {
+    background: #9e9e9e;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+}
+
+.badgeToday {
+    background: #ff9800;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+}
+
+.badgeScheduled {
+    background: #2196f3;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+}
